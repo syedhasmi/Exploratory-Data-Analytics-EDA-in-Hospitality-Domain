@@ -39,15 +39,6 @@ Hotels_Analysis_Project/
 │   └── hotels_analysis.ipynb  # Analysis notebook
 └── README.md
 ```
- 
-## Getting Started
- 
-```bash
-git clone https://github.com/syedhasmi/Hotels_Analysis_Project.git
-cd Hotels_Analysis_Project
-pip install pandas matplotlib jupyter
-jupyter notebook Hotels_analysis/hotels_analysis.ipynb
-```
 
 ---
  
