@@ -48,15 +48,9 @@ cd Hotels_Analysis_Project
 pip install pandas matplotlib jupyter
 jupyter notebook Hotels_analysis/hotels_analysis.ipynb
 ```
- 
-## Future Work
- 
-- Standardise date formats before merging tables to prevent data loss.
-- Complete the remaining exercises in the notebook.
-- Develop an interactive dashboard using Power BI or Streamlit.
- 
+
 ---
  
 **Dataset:** Codebasics
-**Author:** Hasmi Najimali Saiyad · [GitHub](https://github.com/syedhasmi)
+**Author:** Hasmi Najimali Saiyad
  
